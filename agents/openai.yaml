@@ -1,0 +1,4 @@
+interface:
+  display_name: "LLM Council V2"
+  short_description: "Independent drafts, blind reviews, and configurable models"
+  default_prompt: "使用 $llm-council-v2 让多个模型独立回答这个问题，并总结最重要的分歧。"
